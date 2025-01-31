@@ -12,3 +12,43 @@ public class ApiResponse<T> {
 - 잘못된 API 요청 및 서버 에러인 경우에는 ErrorCode를 사용하여 메시지와 함께 적절한 응답을 반환합니다.
     - ex) 상품 정보를 찾을 수 있는 경우: {code=404, status="NOT_FOUND", message="상품 정보를 조회할 수 없습니다."}
 
+# 상품
+
+## 상품 생성
+
+> request
+
+```
+POST /api/v1/products
+
+{
+
+}
+```
+
+> response
+```
+{
+  "code": 201,
+  "status": "CREATED",
+  "message": "성공적으로 생성되었습니다."
+}
+```
+
+
+## 상품 정보 조회
+
+> Request
+
+```
+GET /api/v1/products/{productId}
+```
+
+> Response
+
+```
+```
+
+## 
+
+
